@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A conversation with Maker & Co. | Blog Post</title>
+    <!-- Inter Font -->
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./lightbox.css">
+    <style>
+        .hero-image-wrapper {
+            position: relative;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+    <!-- STICKY NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#" class="logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="#6941C6" stroke-width="4"></circle>
+                    </svg>
+                    Untitled UI
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Resources</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-link">Log in</a>
+                <a href="#" class="btn btn-primary">Sign up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="publish-date">Published 20 Jan 2024</span>
+            <h1>A conversation with Maker & Co.</h1>
+            <p class="hero-subtitle">Maker & Co is an Australian branding agency. We speak to the founders about the agency, managing its growth and what it's like building products that people just love.</p>
+        </div>
+            <div class="hero-images">
+                <div class="slider-container" id="heroSlider">
+                    <div class="img-wrapper">
+                        <img src="images/img_1.jpg" alt="Maker & Co Founders">
+                    </div>
+                    <div class="img-wrapper">
+                        <img src="./images/img_2.jpg" alt="Studio discussion">
+                    </div>
+                    <div class="hero-image-wrapper">
+                    <!-- Lightbox Trigger -->
+                    <button id="open-lightbox-index" class="lightbox-trigger" style="bottom: 16px; right: 16px; width: 48px; height: 48px;" title="Open Deep-Zoom viewer">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6941C6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                    <img src="images/hero_1.jpg" alt="UX review presentations">
+                </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn" id="btnPrev" aria-label="Previous image">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="slider-btn" id="btnNext" aria-label="Next image">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+    </header>
+
+    <!-- MAIN ARTICLE BODY (720px max width) -->
+    <main class="content-body">
+        <article class="content-wrapper">
+            <h2>Introduction</h2>
+            <p>Melbourne based strategy and design studio Maker & Co aim to build resilient brands, businesses, and organisations. Whether that's helping companies reinvent, grow and navigate complex business challenges, or helping them launch new ideas into the world.</p>
+            <p>They pride themselves on bringing a human-centered approach to their work, solving complex problems by understanding people's needs and aspirations. You can usually find them trying out new ideas mapping out customer journeys or just arguing over the coffee machine.</p>
+
+            <img class="content-img" src="images/img_3.jpg" alt="Team collaborating">
+
+            <div class="caption">Founders of Maker & Co in their Melbourne studio.</div>
+
+            <blockquote class="quote-block">
+                <p>“The powerful action prototyping capabilities and general focus across design teams and organizations, gives us a clear appreciation of the system state, and aggregated inputs that guide decisions at project milestones.â€</p>
+                <div class="quote-author">
+                    <img src="images/img_4.jpg" alt="Renee wells">
+                    <div>
+                        <strong>Renee Wells</strong>
+                        <span>Product Designer</span>
+                    </div>
+                </div>
+            </blockquote>
+
+            <p>Maker & Co recently ran a workshop with their team on remote working where they collectively decided what their non-negotiables were going to be as they work towards a completely flexible structure.</p>
+
+            <h2>Software and tools</h2>
+            <p>Self-reflection isn't fully possible through processes only. They utilize a mix of tools out to facilitate collaboration, communication and tracking. Software is very easy tools but it depends on the mindset of the team to use them right. Some teams may use Slack as just a chat but we use it as the office!</p>
+            <p>A big chunk of Maker & Co relies on abstract tools like Notion and Figma. It gives the team flexibility to build systems the way they work, rather than conforming to rigid platforms.</p>
+            
+            <ul class="article-list">
+                <li><strong>Notion:</strong> Used as our digital home base. From sprint planning to documentation</li>
+                <li><strong>Figma:</strong> Our primary design tool. We run brainstorms, design sprints and create our entire design systems directly in Figma.</li>
+                <li><strong>Linear:</strong> Used for issue tracking and development workflow.</li>
+            </ul>
+
+            <img class="content-img mt-4" src="images/img_5.jpg" alt="Sketching ideas">
+            <div class="caption">Reviewing new interface designs on the studio wall.</div>
+
+            <div class="summary-box">
+                <h3>Conclusion</h3>
+                <p>Building a successful remote-first agency is no small feat. It requires intention, the right tools, and an environment built on trust. What we've learned from Maker & Co is that having strong communication practices consistently outperforms the exact software tools chosen.</p>
+                <p>“We try to optimize for focus, not presence,â€ they tell us as we wrap up our interview. It's a philosophy that clearly resonates in the quality of the work they produce.</p>
+            </div>
+            
+            <div class="author-bio">
+                <div class="author-info">
+                    <img src="images/img_6.jpg" alt="Olivia Rhye">
+                    <div>
+                        <strong>Olivia Rhye</strong>
+                        <span>Product Designer</span>
+                    </div>
+                </div>
+                <div class="post-actions">
+                    <button class="btn btn-outline">Copy link</button>
+                    <button class="btn btn-outline">LinkedIn</button>
+                    <button class="btn btn-outline">Facebook</button>
+                    <button class="btn btn-outline">Twitter</button>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- LATEST BLOG POSTS GRID -->
+    <section class="latest-posts-section">
+        <div class="latest-header">
+            <div>
+                <h2>Latest blog posts</h2>
+                <p>Tool and strategies modern teams need to help their companies grow.</p>
+            </div>
+            <a href="#" class="btn btn-primary">View all posts</a>
+        </div>
+
+        <div class="blog-grid">
+            <!-- Card 1 -->
+            <article class="blog-card">
+                <img src="images/img_7.jpg" alt="UX review" class="card-img">
+                <div class="card-content">
+                    <span class="category">Design</span>
+                    <h3><span class="typewriter">UX review presentations</span> <span class="arrow">↗</span></h3>
+                    <p>How do you create compelling presentations that wow your colleagues and impress your managers?</p>
+                    <div class="author-row">
+                        <img src="images/img_8.jpg" alt="Olivia Rhye">
+                        <div>
+                            <strong>Olivia Rhye</strong>
+                            <span>20 Jan 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="blog-card">
+                <img src="images/img_9.jpg" alt="Migrating to Linear" class="card-img">
+                <div class="card-content">
+                    <span class="category">Product</span>
+                    <h3>Migrating to Linear 101 <span class="arrow">↗</span></h3>
+                    <p>Linear helps streamline software projects, sprints, tasks, and bug tracking. Here's how to get started.</p>
+                    <div class="author-row">
+                        <img src="images/img_10.jpg" alt="Phoenix Baker">
+                        <div>
+                            <strong>Phoenix Baker</strong>
+                            <span>19 Jan 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="blog-card">
+                <img src="https://images.unsplash.com/photo-1627398225056-ee1b2a1aab60?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="API Architecture" class="card-img">
+                <div class="card-content">
+                    <span class="category">Software Engineering</span>
+                    <h3>Building your API Stack <span class="arrow">↗</span></h3>
+                    <p>The rise of RESTful APIs has been met by a rise in tools for creating, testing, and managing them.</p>
+                    <div class="author-row">
+                        <img src="images/img_11.jpg" alt="Lana Steiner">
+                        <div>
+                            <strong>Lana Steiner</strong>
+                            <span>18 Jan 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- FOOTER CTA -->
+    <section class="footer-cta">
+        <div class="cta-content">
+            <h2>No long-term contracts.<br>No catches.</h2>
+            <p>Start your 30-day free trial today.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-outline">Learn more</a>
+                <a href="#" class="btn btn-primary">Get started</a>
+            </div>
+        </div>
+        <div class="cta-images">
+            <img class="img-top" src="images/img_12.jpg" alt="">
+            <img class="img-bottom-1" src="images/img_13.jpg" alt="">
+            <img class="img-bottom-2" src="images/img_14.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div>
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="#">Overview</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Solutions <span class="badge">New</span></a></li>
+                    <li><a href="#">Tutorials</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Releases</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Media kit</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Help centre</a></li>
+                    <li><a href="#">Tutorials</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Use cases</h4>
+                <ul>
+                    <li><a href="#">Startups</a></li>
+                    <li><a href="#">Enterprise</a></li>
+                    <li><a href="#">Government</a></li>
+                    <li><a href="#">SaaS centre</a></li>
+                    <li><a href="#">Marketplaces</a></li>
+                    <li><a href="#">Ecommerce</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Social</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">AngelList</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">Licenses</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" stroke="#6941C6" stroke-width="4"></circle>
+                </svg>
+                Untitled UI
+            </div>
+            <p>© 2024 Untitled UI. All rights reserved.</p>
+        </div>
+    </footer>
+    </div>
+
+    <!-- Carousel functionality -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slider = document.getElementById('heroSlider');
+            const btnPrev = document.getElementById('btnPrev');
+            const btnNext = document.getElementById('btnNext');
+
+            // Scroll amount is roughly half the container or one image wrapper
+            const scrollAmount = slider.clientWidth / 2;
+
+            btnNext.addEventListener('click', () => {
+                slider.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            });
+
+            btnPrev.addEventListener('click', () => {
+                slider.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+            });
+        });
+    </script>
+    <script src="./lib/openseadragon/openseadragon.min.js"></script>
+    <script src="./lightbox.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slider = document.getElementById('heroSlider');
+            const btnPrev = document.getElementById('btnPrev');
+            const btnNext = document.getElementById('btnNext');
+
+            // Scroll amount is roughly half the container or one image wrapper
+            const scrollAmount = slider.clientWidth / 2;
+
+            btnNext.addEventListener('click', () => {
+                slider.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            });
+
+            btnPrev.addEventListener('click', () => {
+                slider.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+            });
+        });
+
+        // Lightbox Init
+        initDeepZoomLightbox('#open-lightbox-index', [
+            'images/hero_1.jpg',
+            'images/hero_2.jpg',
+            'images/hero_3.jpg'
+        ]);
+    </script>
+</body>
+
+

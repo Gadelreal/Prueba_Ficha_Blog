@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UX review presentations - Detail</title>
+    <!-- Inter Font -->
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./lightbox.css">
+    <style>
+        /* Specific overrides for the second page layout */
+        .secondary-hero {
+            max-width: 720px;
+            margin: 4rem auto 2rem;
+            text-align: center;
+        }
+
+        .secondary-hero h1 {
+            font-size: 36px;
+            margin-bottom: 1rem;
+        }
+
+        .secondary-hero p {
+            font-size: 20px;
+            color: var(--gray-600);
+            margin-bottom: 2rem;
+        }
+
+        .banner-img {
+            width: 100%;
+            margin-bottom: 3rem;
+            max-width: 1216px;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        .four-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+        }
+
+        @media (min-width: 900px) {
+            .four-grid {
+                grid-template-columns: repeat(4, 1fr) !important;
+            }
+        }
+
+        /* Banner Container Positioning */
+        .banner-container {
+            position: relative;
+            max-width: 1216px;
+            margin: 0 auto 3rem auto;
+            padding: 0 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- STICKY NAVBAR -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-left">
+                    <a href="#" class="logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="#6941C6" stroke-width="4"></circle>
+                        </svg>
+                        Untitled UI
+                    </a>
+                    <ul class="nav-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Resources</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="nav-right">
+                    <a href="#" class="nav-link">Log in</a>
+                    <a href="#" class="btn btn-primary">Sign up</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- SECONDARY HERO -->
+        <header class="secondary-hero">
+            <span class="publish-date" style="justify-content: center; display: flex;">Published 13 Jan 2024</span>
+            <h1 class="typewriter" style="animation-duration: 2.5s, 0.75s; margin: 0 auto 1rem;">UX review presentations</h1>
+            <p>How do you create compelling presentations that wow your colleagues and impress your managers?</p>
+            <div class="author-row" style="justify-content: center; margin-bottom: 2rem;">
+                <img src="images/img_4.jpg" alt="Olivia Rhye">
+                <div style="text-align: left;">
+                    <strong>Olivia Rhye</strong>
+                    <span>Product Designer</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="banner-container">
+            <button id="open-lightbox" class="lightbox-trigger" style="right: calc(2rem + 24px);" title="Open Deep-Zoom viewer">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#6941C6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </button>
+            <img src="./images/img_15.jpg" alt="UX review presentations">
+        </div>
+
+        <!-- MAIN ARTICLE BODY (720px max width) -->
+        <main class="content-body">
+            <article class="content-wrapper">
+                <h2>Introduction</h2>
+                <p>When you're a designer your work is constantly under review. Even when you're communicating with your team you're likely creating presentations to convince them to follow your point of view.</p>
+                <p>Because there is so much pressure on designers to present concepts and communicate design decisions effectively, many dread the presentations and hate them with a passion.</p>
+                <p>They see presentations as a necessary evil to keep people happy and get sign-off, or they don't see the value of investing time in crafting a narrative. The irony is that effective presentations can actually make your job a lot easier.</p>
+
+                <img class="content-img mt-4" src="images/img_16.jpg" alt="Team collaborating on UX" id="midImg1">
+                <div class="caption">Reviewing new interface designs on the studio wall.</div>
+
+                <p>The truth is that effective presentations don't just sell an idea. Your ability to present effectively can help you elevate your career, build trust with your team, and increase your overall impact.</p>
+
+                <blockquote class="quote-block">
+                    <p>“The powerful action prototyping capabilities and general focus across design teams and organizations, gives us a clear appreciation of the system state, and aggregated inputs that guide decisions at project milestones.â€</p>
+                    <div class="quote-author">
+                        <img src="images/img_4.jpg" alt="Renee wells">
+                        <div>
+                            <strong>Renee Wells</strong>
+                            <span>Product Designer</span>
+                        </div>
+                    </div>
+                </blockquote>
+
+                <p>Maker & Co recently ran a workshop with their team on remote working where they collectively decided what their non-negotiables were going to be as they work towards a completely flexible structure.</p>
+
+                <h2>Software and tools</h2>
+                <p>Self-reflection isn't fully possible through processes only. They utilize a mix of tools out to facilitate collaboration, communication and tracking. Software is very easy tools but it depends on the mindset of the team to use them right. Some teams may use Slack as just a chat but we use it as the office!</p>
+                <p>A big chunk of Maker & Co relies on abstract tools like Notion and Figma. It gives the team flexibility to build systems the way they work, rather than conforming to rigid platforms.</p>
+                
+                <ul class="article-list">
+                    <li><strong>Notion:</strong> Used as our digital home base. From sprint planning to documentation</li>
+                    <li><strong>Figma:</strong> Our primary design tool. We run brainstorms, design sprints and create our entire design systems directly in Figma.</li>
+                    <li><strong>Linear:</strong> Used for issue tracking and development workflow.</li>
+                </ul>
+
+                <img class="content-img mt-4" src="images/img_17.jpg" alt="Sketching ideas" id="midImg2">
+                <div class="caption">Reviewing new interface designs on the studio wall.</div>
+
+                <div class="summary-box">
+                    <h3>Conclusion</h3>
+                    <p>Building a successful remote-first agency is no small feat. It requires intention, the right tools, and an environment built on trust. What we've learned from Maker & Co is that having strong communication practices consistently outperforms the exact software tools chosen.</p>
+                    <p>“We try to optimize for focus, not presence,â€ they tell us as we wrap up our interview. It's a philosophy that clearly resonates in the quality of the work they produce.</p>
+                </div>
+                
+                <div class="author-bio">
+                    <div class="author-info">
+                        <img src="images/img_4.jpg" alt="Olivia Rhye">
+                        <div>
+                            <strong>Olivia Rhye</strong>
+                            <span>Product Designer</span>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <button class="btn btn-outline">Copy link</button>
+                        <button class="btn btn-outline">LinkedIn</button>
+                        <button class="btn btn-outline">Facebook</button>
+                        <button class="btn btn-outline">Twitter</button>
+                    </div>
+                </div>
+            </article>
+        </main>
+
+        <!-- MORE FROM THE BLOG GRID (4 Articles) -->
+        <section class="latest-posts-section">
+            <div class="latest-header" style="flex-direction: column; gap: 0.5rem; margin-bottom: 2rem;">
+                <h2 style="font-size: 24px;">From the blog</h2>
+                <p>The latest industry news, interviews, technologies, and resources.</p>
+            </div>
+
+            <!-- Changed to 2 columns on desktop according to Figma screenshot grid layout -->
+            <div class="blog-grid" style="grid-template-columns: repeat(2, 1fr) !important; gap: 32px; padding-bottom: 4rem;">
+                
+                <article class="blog-card">
+                    <img src="images/img_18.jpg" alt="Design System" class="card-img" style="height: 240px;" id="blog1">
+                    <div class="card-content">
+                        <h3><span class="typewriter" style="animation-delay: 1s; animation-fill-mode: both;">UX review presentations</span> <span class="arrow">↗</span></h3>
+                        <p>How do you create compelling presentations that wow your colleagues and impress your managers?</p>
+                        <div class="author-row">
+                            <span style="color: var(--primary-600); font-weight: 700;">Design</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <img src="images/img_19.jpg" alt="Migrating to Linear" class="card-img" style="height: 240px;" id="blog2">
+                    <div class="card-content">
+                        <h3>Migrating to Linear 101 <span class="arrow">↗</span></h3>
+                        <p>Linear helps streamline software projects, sprints, tasks, and bug tracking. Here's how to get started.</p>
+                        <div class="author-row">
+                            <span style="color: var(--primary-600); font-weight: 700;">Product</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <img src="images/img_20.jpg" alt="API Architecture" class="card-img" style="height: 240px;" id="blog3">
+                    <div class="card-content">
+                        <h3>Building your API Stack <span class="arrow">↗</span></h3>
+                        <p>The rise of RESTful APIs has been met by a rise in tools for creating, testing, and managing them.</p>
+                        <div class="author-row">
+                            <span style="color: var(--primary-600); font-weight: 700;">Software Engineering</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <img src="images/img_21.jpg" alt="Collaboration" class="card-img" style="height: 240px;" id="blog4">
+                    <div class="card-content">
+                        <h3>Our top 10 Javascript frameworks to use <span class="arrow">↗</span></h3>
+                        <p>JavaScript frameworks make development easy with extensive features and functionalities.</p>
+                        <div class="author-row">
+                            <span style="color: var(--primary-600); font-weight: 700;">Software Engineering</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <div style="text-align: right; margin-bottom: 2rem;">
+                <a href="#" class="btn btn-primary">View all posts</a>
+            </div>
+        </section>
+
+        <!-- METRICS/CTA BANNER -->
+        <section style="background-color: var(--gray-100); padding: 4rem 2rem; display: flex; flex-wrap: wrap; gap: 3rem; justify-content: space-between; align-items: center; max-width: 1216px; margin: 0 auto; margin-bottom: 6rem;">
+            <div style="flex: 1 1 400px; max-width: 480px;">
+                <h2 style="font-size: 36px;">Join 4,000+ startups growing with Untitled</h2>
+                <ul style="list-style: none; padding: 0; margin: 2rem 0;">
+                    <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;"><span style="color: var(--primary-600);">✓</span> 30-day free trial</li>
+                    <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;"><span style="color: var(--primary-600);">✓</span> Per-seat pricing</li>
+                    <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;"><span style="color: var(--primary-600);">✓</span> Cancel anytime</li>
+                </ul>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <button class="btn btn-outline">Learn more</button>
+                    <button class="btn btn-primary">Get started</button>
+                </div>
+            </div>
+            <div style="flex: 1 1 400px; max-width: 600px;">
+                 <img src="images/img_22.jpg" alt="Dashboard preview" style="width: 100%; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);" id="ctaImg">
+            </div>
+        </section>
+
+        <!-- DARK FOOTER -->
+        <footer class="main-footer" style="background-color: var(--gray-900); padding: 4rem 2rem 2rem; max-width: 100%; border-radius: 0;">
+            <div class="container">
+                <div class="footer-grid" style="margin-bottom: 4rem;">
+                    <div>
+                        <h4 style="color: var(--gray-300);">Product</h4>
+                        <ul>
+                            <li><a href="#" style="color: var(--gray-400);">Overview</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Features</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Solutions <span class="badge" style="background-color: rgba(255,255,255,0.1); color: var(--white);">New</span></a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Tutorials</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Pricing</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Releases</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--gray-300);">Company</h4>
+                        <ul>
+                            <li><a href="#" style="color: var(--gray-400);">About us</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Careers</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Press</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">News</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Media kit</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--gray-300);">Resources</h4>
+                        <ul>
+                            <li><a href="#" style="color: var(--gray-400);">Blog</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Newsletter</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Events</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Help centre</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Tutorials</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Support</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--gray-300);">Use cases</h4>
+                        <ul>
+                            <li><a href="#" style="color: var(--gray-400);">Startups</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Enterprise</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Government</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">SaaS centre</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Marketplaces</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Ecommerce</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--gray-300);">Social</h4>
+                        <ul>
+                            <li><a href="#" style="color: var(--gray-400);">Twitter</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">LinkedIn</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Facebook</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">GitHub</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">AngelList</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Dribbble</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--gray-300);">Legal</h4>
+                        <ul>
+                            <li><a href="#" style="color: var(--gray-400);">Terms</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Privacy</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Cookies</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Licenses</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Settings</a></li>
+                            <li><a href="#" style="color: var(--gray-400);">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom" style="border-top-color: var(--gray-700);">
+                    <div class="logo" style="color: var(--white);">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="#6941C6" stroke-width="4"></circle>
+                        </svg>
+                        Untitled UI
+                    </div>
+                    <p style="color: var(--gray-400);">© 2024 Untitled UI. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+<script src="./lib/openseadragon/openseadragon.min.js"></script>
+<script src="./lightbox.js"></script>
+<script>
+    initDeepZoomLightbox('#open-lightbox', [
+        'images/img_15.jpg',
+        'images/seq_1.jpg',
+        'images/seq_2.jpg',
+        'images/seq_3.jpg',
+        'images/seq_4.jpg'
+    ]);
+</script>
+</html>
+

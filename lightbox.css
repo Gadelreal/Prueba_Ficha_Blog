@@ -1,0 +1,160 @@
+/* LIGHTBOX & OPENSEADRAGON STYLES */
+
+.osd-fullscreen-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.98);
+    z-index: 10000;
+    display: none;
+    flex-direction: column;
+    opacity: 0;
+    transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.osd-fullscreen-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.osd-close-btn {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    width: 48px;
+    height: 48px;
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10002;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.osd-close-btn:hover {
+    transform: scale(1.1);
+    background-color: #f3f4f6;
+}
+
+.osd-controls {
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    z-index: 10001;
+    background: rgba(255,255,255,0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+}
+
+.osd-counter {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 40px;
+    text-align: center;
+}
+
+.osd-btn {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.osd-btn:hover {
+    background-color: #f9fafb;
+    border-color: #d1d5db;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.osd-side-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10001;
+    transition: all 0.2s;
+    backdrop-filter: blur(5px);
+}
+
+.osd-side-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-50%) scale(1.1);
+}
+
+#osd-prev { left: 2rem; }
+#osd-next { right: 2rem; }
+
+/* Drag cursor for OSD */
+#openseadragon1, .openseadragon-canvas {
+    cursor: move !important;
+    cursor: grab !important;
+    cursor: -webkit-grab !important;
+}
+#openseadragon1:active, .openseadragon-canvas:active {
+    cursor: grabbing !important;
+    cursor: -webkit-grabbing !important;
+}
+
+.osd-btn, .osd-side-btn, .osd-close-btn {
+    cursor: pointer !important;
+}
+
+/* Lightbox Trigger Button (Magnifier) */
+.lightbox-trigger {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 100;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.lightbox-trigger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.2);
+}
+
+.lightbox-trigger svg {
+    transition: transform 0.2s;
+}
+
+.lightbox-trigger:hover svg {
+    transform: scale(1.1);
+}
