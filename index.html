@@ -56,15 +56,15 @@
                     <div class="img-wrapper">
                         <img src="./images/img_2.jpg" alt="Studio discussion">
                     </div>
-                    <div class="hero-image-wrapper">
+                    <div class="img-wrapper hero-image-wrapper">
                     <!-- Lightbox Trigger -->
-                    <button id="open-lightbox-index" class="lightbox-trigger" style="bottom: 16px; right: 16px; width: 48px; height: 48px;" title="Open Deep-Zoom viewer">
+                    <button id="open-lightbox-index" class="lightbox-trigger" style="position: absolute; bottom: 16px; right: 16px; width: 48px; height: 48px;" title="Open Deep-Zoom viewer">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6941C6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                             <circle cx="11" cy="11" r="8"></circle>
                             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                         </svg>
                     </button>
-                    <img src="images/hero_1.jpg" alt="UX review presentations">
+                    <img src="images/img_3.jpg" alt="UX review presentations">
                 </div>
                 </div>
                 <div class="slider-controls">
@@ -313,7 +313,7 @@
             const btnPrev = document.getElementById('btnPrev');
             const btnNext = document.getElementById('btnNext');
 
-            // Scroll amount is roughly half the container or one image wrapper
+            // Scroll amount for buttons
             const scrollAmount = slider.clientWidth / 2;
 
             btnNext.addEventListener('click', () => {
@@ -323,13 +323,69 @@
             btnPrev.addEventListener('click', () => {
                 slider.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
             });
+
+            // Fluid Drag Functionality (PointerEvents + RequestAnimationFrame)
+            let isDragging = false;
+            let startX;
+            let scrollLeft;
+            let rafId = null;
+
+            const startDragging = (e) => {
+                isDragging = true;
+                slider.style.cursor = 'grabbing';
+                slider.style.scrollSnapType = 'none';
+                slider.style.scrollBehavior = 'auto';
+                
+                // e.pageX handles both Mouse and Pointer events
+                startX = e.pageX - slider.offsetLeft;
+                scrollLeft = slider.scrollLeft;
+                
+                // Prevent selection/standard behavior
+                if (e.pointerType === 'mouse') e.preventDefault();
+            };
+
+            const stopDragging = () => {
+                if (!isDragging) return;
+                isDragging = false;
+                slider.style.cursor = 'grab';
+                slider.style.scrollSnapType = 'x mandatory';
+                slider.style.scrollBehavior = 'smooth';
+                
+                if (rafId) {
+                    cancelAnimationFrame(rafId);
+                    rafId = null;
+                }
+            };
+
+            const move = (e) => {
+                if (!isDragging) return;
+                
+                const x = e.pageX - slider.offsetLeft;
+                const walk = (x - startX) * 1.5; // Multiplier for better feel
+                
+                // Use requestAnimationFrame to decouple calculation from rendering
+                if (rafId) cancelAnimationFrame(rafId);
+                rafId = requestAnimationFrame(() => {
+                    slider.scrollLeft = scrollLeft - walk;
+                });
+            };
+
+            // Use PointerEvents for unified Mouse/Touch/Stylus support
+            slider.addEventListener('pointerdown', startDragging);
+            window.addEventListener('pointerup', stopDragging);
+            window.addEventListener('pointermove', move);
+            slider.addEventListener('pointerleave', stopDragging);
+            
+            // Prevent context menu while dragging
+            slider.addEventListener('contextmenu', e => {
+                if (isDragging) e.preventDefault();
+            });
         });
 
-        // Lightbox Init
         initDeepZoomLightbox('#open-lightbox-index', [
-            'images/hero_1.jpg',
-            'images/hero_2.jpg',
-            'images/hero_3.jpg'
+            'images/img_1.jpg',
+            'images/img_2.jpg',
+            'images/img_3.jpg'
         ]);
     </script>
 </body>

@@ -238,6 +238,7 @@ img {
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     padding-bottom: 1rem; /* For scrollbar */
+    cursor: grab;
 }
 
 /* Hide scrollbar for cleaner UI */
@@ -250,7 +251,7 @@ img {
 }
 
 .img-wrapper {
-    flex: 0 0 calc(50% - 0.75rem);
+    flex: 0 0 calc(45% - 0.75rem);
     height: 480px;
     scroll-snap-align: start;
 }
