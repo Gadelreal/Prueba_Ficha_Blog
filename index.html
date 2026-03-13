@@ -190,7 +190,7 @@
 
             <!-- Card 3 -->
             <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1627398225056-ee1b2a1aab60?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="API Architecture" class="card-img">
+                <img src="./images/blog_api_stack.jpg" alt="API Architecture" class="card-img">
                 <div class="card-content">
                     <span class="category">Software Engineering</span>
                     <h3>Building your API Stack <span class="arrow">↗</span></h3>
@@ -305,26 +305,6 @@
         </div>
     </footer>
     </div>
-
-    <!-- Carousel functionality -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const slider = document.getElementById('heroSlider');
-            const btnPrev = document.getElementById('btnPrev');
-            const btnNext = document.getElementById('btnNext');
-
-            // Scroll amount is roughly half the container or one image wrapper
-            const scrollAmount = slider.clientWidth / 2;
-
-            btnNext.addEventListener('click', () => {
-                slider.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-            });
-
-            btnPrev.addEventListener('click', () => {
-                slider.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
-            });
-        });
-    </script>
     <script src="./lib/openseadragon/openseadragon.min.js"></script>
     <script src="./lightbox.js"></script>
     <script>
